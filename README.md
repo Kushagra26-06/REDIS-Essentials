@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/docker-library/docs/0e42ee108b46e1ba6333e9eb44201b8f26c4032d/redis/logo.png" alt="Redis Logo" width="200"/>
 </div>
 
-# Redis - The Open Source, In-Memory Data Structure Store
+# Redis - The Open Source, In-Memory Data Structure Store.
 
 Redis (Remote Dictionary Server) is an open-source, in-memory data structure store used as a database, cache, message broker, and streaming engine. It provides sub-millisecond response times, enabling millions of requests per second for real-time applications.
 
